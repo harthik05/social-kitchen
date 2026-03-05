@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Kitchen | The Social Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="book-kitchen.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="black.html"class="logo">
+            <img href="black.html" src="logo.png" alt="The Social Kitchen Logo">
+            <span>The Social Kitchen</span>
+        </a>
+        <nav class="main-nav">
+            <ul>
+                  <li><a href="black.html">Home</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="kitchens.html">Kitchens</a></li>
+                <li><a href="list.html">List Your Kitchen</a></li>
+                <li><a href="book-now.html" class="nav-button">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content book-kitchen-page">
+        <section class="kitchen-details-container">
+            <div class="kitchen-info-card">
+                <img id="kitchen-image" src="" alt="Selected Kitchen">
+                <div class="info-content">
+                    <h1 id="kitchen-name"></h1>
+                    <p id="kitchen-description"></p>
+                    <div class="info-meta">
+                        <span id="kitchen-location"></span> | <span id="kitchen-price"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-form-container">
+                <h2>Book This Kitchen</h2>
+                <form id="booking-form" action="#">
+                    <div class="form-section">
+                        <div class="form-group">
+                            <label for="date-select">Date</label>
+                            <input type="date" id="date-select" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time-select">Time</label>
+                            <select id="time-select" name="time" required>
+                                <option value="">Select a time slot</option>
+                                <option value="9am">9:00 AM</option>
+                                <option value="11am">11:00 AM</option>
+                                <option value="1pm">1:00 PM</option>
+                                <option value="3pm">3:00 PM</option>
+                                <option value="5pm">5:00 PM</option>
+                                <option value="7pm">7:00 PM</option>
+                                <option value="9pm">9:00 PM</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <input type="number" id="guests" name="guests" min="1" max="10" value="2" required>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Your Contact Information</h3>
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="cta-button">Confirm Booking</button>
+                    <div id="booking-message" class="hidden"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 The Social Kitchen. All rights reserved.</p>
+    </footer>
+    
+    <script src="book-kitchen.js"></script>
+</body>
+</html>

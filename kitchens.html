@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Kitchens | The Social Kitchen</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet" href="kitchens.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="black.html" class="logo">
+            <img href="black.html"src=" https://png.pngtree.com/png-clipart/20230628/original/pngtree-kitchen-logo-vector-png-image_9234692.png" alt="The Social Kitchen Logo">
+            <span>The Social Kitchen</span>
+        </a>
+        <nav class="main-nav">
+            <ul>
+                  <li><a href="black.html">Home</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                 <li><a href="kitchens.html" class="main-navhome">Kitchens</a></li>
+                <li><a href="list.html">List Your Kitchen</a></li>
+                <li><a href="book-now.html" class="nav-button">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="kitchen-listing-header">
+            <h1>Our Kitchens</h1>
+            <p>Find the perfect space for your next culinary creation.</p>
+        </section>
+
+        <section class="filter-bar">
+            <span>Filter by:</span>
+            <button class="filter-button" data-filter="all">All</button>
+            <button class="filter-button" data-filter="urban">Urban</button>
+            <button class="filter-button" data-filter="suburban">Suburban</button>
+            <button class="filter-button" data-filter="luxury">Luxury</button>
+        </section>
+
+        <section class="kitchen-grid">
+            <div class="kitchen-card" data-category="urban">
+                <img src="https://images.unsplash.com/photo-1549724102-1c255760824b?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Modern Kitchen Loft">
+                <div class="card-details">
+                    <h3>The Urban Loft</h3>
+                    <p class="location">Downtown Chicago</p>
+                    <p class="description">Sleek, modern design with state-of-the-art appliances and a city view.</p>
+                    <div class="price"><span>$60</span> / hour</div>
+                    <a href="book-kitchen.html?id=urban-loft" class="book-link">Book Now</a>
+                </div>
+            </div>
+
+            <div class="kitchen-card" data-category="suburban">
+                <img src="https://images.unsplash.com/photo-1627953257850-2c71329665d9?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8fDB8fHx8fA%3D%3D" alt="Cozy Suburban Kitchen">
+                <div class="card-details">
+                    <h3>The Cozy Retreat</h3>
+                    <p class="location">Denver Suburbs</p>
+                    <p class="description">A warm, inviting kitchen with a fireplace. Perfect for a cozy night in.</p>
+                    <div class="price"><span>$45</span> / hour</div>
+                    <a href="book-kitchen.html?id=cozy-retreat" class="book-link">Book Now</a>
+                </div>
+            </div>
+
+            <div class="kitchen-card" data-category="luxury">
+                <img src="https://images.unsplash.com/photo-1563235332-9c3629e3a6c0?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Luxury Chef's Kitchen">
+                <div class="card-details">
+                    <h3>The Chef's Dream</h3>
+                    <p class="location">Beverly Hills</p>
+                    <p class="description">A professional-grade kitchen with top-of-the-line equipment and a wine cellar.</p>
+                    <div class="price"><span>$120</span> / hour</div>
+                    <a href="book-kitchen.html?id=chefs-dream" class="book-link">Book Now</a>
+                </div>
+            </div>
+            
+            <div class="kitchen-card" data-category="urban">
+                <img src="https://images.unsplash.com/photo-1599819958043-34e8d2e82110?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Spacious Urban Kitchen">
+                <div class="card-details">
+                    <h3>The City View</h3>
+                    <p class="location">New York City</p>
+                    <p class="description">An open, sunlit space with incredible views and a minimalist design.</p>
+                    <div class="price"><span>$75</span> / hour</div>
+                    <a href="book-kitchen.html?id=city-view" class="book-link">Book Now</a>
+                </div>
+            </div>
+            
+            <div class="kitchen-card" data-category="suburban">
+                <img src="https://images.unsplash.com/photo-1615560410403-1620253457a1?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Traditional Kitchen">
+                <div class="card-details">
+                    <h3>The Family Kitchen</h3>
+                    <p class="location">Austin, Texas</p>
+                    <p class="description">A large, traditional kitchen with a giant island, perfect for a group.</p>
+                    <div class="price"><span>$50</span> / hour</div>
+                    <a href="book-kitchen.html?id=family-kitchen" class="book-link">Book Now</a>
+                </div>
+            </div>
+            
+            <div class="kitchen-card" data-category="luxury">
+                <img src="https://images.unsplash.com/photo-1616782531061-f3b7f14b31a8?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Elegant White Kitchen">
+                <div class="card-details">
+                    <h3>The Minimalist Suite</h3>
+                    <p class="location">Los Angeles</p>
+                    <p class="description">A clean, bright space with elegant marble countertops and high-end finishes.</p>
+                    <div class="price"><span>$95</span> / hour</div>
+                    <a href="book-kitchen.html?id=minimalist-suite" class="book-link">Book Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 The Social Kitchen. All rights reserved.</p>
+    </footer>
+
+    <script src="kitchens.js"></script>
+</body>
+</html>

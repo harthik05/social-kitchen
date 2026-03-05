@@ -1,0 +1,319 @@
+:root {
+    --color-cream: #F5F5DC;
+    --color-terracotta: #df6951;
+    --color-sage: #8A9A5B;
+    --color-charcoal: #36454F;
+    --color-text: #555;
+}
+
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-charcoal);
+    line-height: 1.6;
+    background-color: var(--color-cream);
+}
+
+.section-container {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--color-charcoal);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--color-terracotta);
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: var(--color-text);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* Header & Navigation */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(255, 255, 255, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--color-terracotta);
+    text-decoration: none;
+    display: flex; /* Make the logo a flex container */
+    align-items: center; /* Vertically center the logo and text */
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    max-width: 150px;
+    margin-right: 10px; /* Add some space between the logo and the title */
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+.logo span {
+    font-size: 1.5rem; /* Set the font size for the title */
+    font-weight: 700;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--color-charcoal);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+.main-nav .main-navhome {
+    color: var(--color-terracotta);
+}
+
+.main-nav a:hover {
+    color: var(--color-terracotta);
+}
+
+.nav-button {
+    background-color: var(--color-terracotta);
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+.nav-button:hover {
+    background-color: var(--color-charcoal);
+}
+
+/* Update the existing styles.css file with this new CSS. */
+
+/* Base Styles */
+/* ... (Keep all your existing base styles, header, navigation, and other sections) ... */
+
+/* Hero Section (UPDATED) */
+.hero-carousel {
+    position: relative;
+    height: 80vh;
+    overflow: hidden;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.carousel-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: fade-in-out 18s infinite;
+}
+
+.carousel-slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.slide-1 {
+    background-image: url('https://imgs.search.brave.com/-Bg48kq9-bpwozgjyClZuDqLR4J3Ntuq6hdRyLujPLU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbHVz/LnVuc3BsYXNoLmNv/bS9wcmVtaXVtX3Bo/b3RvLTE2NjE3MTk5/MjQ3NjMtNzczZGMw/ZDM4YzIxP2ZtPWpw/ZyZxPTYwJnc9MzAw/MCZpeGxpYj1yYi00/LjEuMCZpeGlkPU0z/d3hNakEzZkRCOE1I/eHpaV0Z5WTJoOE1Y/eDhZMjkxY0d4bEpU/SXdZMjl2YTJsdVoz/eGxibnd3Zkh3d2ZI/eDhNQT09');
+}
+
+.slide-2 {
+    background-image: url('https://imgs.search.brave.com/D_qHi5wniBvq-Ner8QTrACrtM4xRSrOwgI2Tfm1j_Lk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzQzL2Iy/L2RiLzQzYjJkYmZk/ODlkOTBmZDU0MDU1/MTk4ZWFmOGVhM2Uz/LmpwZw');
+    animation-delay: 6s;
+}
+
+.slide-3 {
+    background-image: url('https://imgs.search.brave.com/s4Gqfc_cMCmK6sjvSRZbnRd6kRt538t3RZlr5IhVhY4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/YmVzdC1lYXRpbmct/c2NlbmVzLWluLXRh/bWlsLWNpbmVtYS12/MC1tMG5rZTY1YnFq/cWMxLmpwZWc_d2lk/dGg9MTIwMCZmb3Jt/YXQ9cGpwZyZhdXRv/PXdlYnAmcz02Y2Ex/MjMwYjljZmQ0ODEx/YjM2N2EyYWVmYWRh/NmU4OTBmNTUxYTQ1');
+    animation-delay: 12s;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+@keyframes fade-in-out {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    33.33% { opacity: 1; }
+    43.33% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+
+/* How It Works Section */
+.steps-grid {
+    display: flex;
+  
+    justify-content: space-around;
+   
+}
+
+.step {
+    max-width: 300px;
+}
+
+.step-icon {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-terracotta);
+    border: 2px solid var(--color-terracotta);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+}
+
+/* Kitchens Section */
+.kitchens-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.kitchen-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kitchen-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.kitchen-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.kitchen-card h3 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 1.4rem;
+}
+
+.kitchen-card p {
+    color: var(--color-text);
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.card-button {
+    display: inline-block;
+    background-color: var(--color-sage);
+    color: #fff;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.card-button:hover {
+    background-color: var(--color-charcoal);
+}
+
+.cta-button{
+    color: var(--color-terracotta);
+    
+}
+/* Final CTA Section */
+#cta{
+    background-color: #8a9a5b;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px 0;
+    background-color: var(--color-charcoal);
+    color: var(--color-cream);
+    font-size: 0.9rem;
+}
+
+/* Scroll Fade-In Effect */
+.section-container.hidden {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.section-container.visible {
+    opacity: 1;
+    transform: translateY(0);
+}

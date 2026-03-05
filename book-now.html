@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Kitchen | The Social Kitchen</title>
+    <link rel="stylesheet" href="styles4.css">
+    <link rel="stylesheet" href="book-now.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="black.html" class="logo">
+            <img href="black.html" src="https://png.pngtree.com/png-clipart/20230628/original/pngtree-kitchen-logo-vector-png-image_9234692.png" alt="The Social Kitchen Logo">
+            <span>The Social Kitchen</span>
+        </a>
+        <nav class="main-nav">
+            <ul>
+                  <li><a href="black.html">Home</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="kitchens.html">Kitchens</a></li>
+                <li><a href="list.html">List Your Kitchen</a></li>
+                <li><a href="book-now.html" class="nav-button">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content book-page">
+        <section class="booking-container">
+            <h1>Book Your Culinary Experience</h1>
+         
+            <p class="intro-text">Select your preferred date and time to reserve a kitchen for your intimate cooking adventure.</p>
+
+            <form id="booking-form" action="#">
+                  <fieldset class="form-section">
+                    <legend>Step 1: Choose Your Kitchen</legend>
+                    <p class="kitchen-choice-text">
+                        You must select a specific kitchen before completing your booking.
+                    </p>
+                    <div class="kitchen-choice-link-container">
+                         <a href="kitchens.html" class="cta-button">Browse and Choose a Kitchen</a>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend>Step 2: Choose Your Time</legend>
+                    <div class="form-group">
+                        <label for="date-select">Date</label>
+                        <input type="date" id="date-select" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time-select">Time</label>
+                        <select id="time-select" name="time" required>
+                            <option value="">Select a time slot</option>
+                            <option value="9am">9:00 AM</option>
+                            <option value="11am">11:00 AM</option>
+                            <option value="1pm">1:00 PM</option>
+                            <option value="3pm">3:00 PM</option>
+                            <option value="5pm">5:00 PM</option>
+                            <option value="7pm">7:00 PM</option>
+                            <option value="9pm">9:00 PM</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend>Step 3: Guests & Details</legend>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" value="2" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="full-name">Your Full Name</label>
+                        <input type="text" id="full-name" name="fullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </fieldset>
+
+                <div class="summary-section">
+                    <h3>Booking Summary</h3>
+                    <p><strong>Date:</strong> <span id="summary-date">Not Selected</span></p>
+                    <p><strong>Time:</strong> <span id="summary-time">Not Selected</span></p>
+                    <p><strong>Guests:</strong> <span id="summary-guests">2</span></p>
+                    <div id="booking-message" class="hidden"></div>
+                    <button type="submit" class="cta-button">Confirm Booking</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 The Social Kitchen. All rights reserved.</p>
+    </footer>
+    
+    <script src="book-now.js"></script>
+</body>
+</html>
